@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Factory machine">
+  <rect width="320" height="200" fill="#e9ecef"/>
+  <rect x="0" y="168" width="320" height="32" fill="#adb5bd"/>
+  <g fill="none" stroke="#f1c40f" stroke-width="6">
+    <path d="M18 170 L18 40 L302 40 L302 170"/>
+  </g>
+  <g stroke="#495057" stroke-width="2">
+    <line x1="40" y1="40" x2="40" y2="168"/><line x1="280" y1="40" x2="280" y2="168"/>
+  </g>
+  <rect x="200" y="128" width="70" height="40" rx="4" fill="#6c757d"/>
+  <rect x="208" y="120" width="54" height="10" fill="#495057"/>
+  <rect x="96" y="150" width="56" height="20" rx="3" fill="#343a40"/>
+  <circle cx="124" cy="146" r="16" fill="#e76624"/>
+  <path d="M124 146 L150 92" stroke="#e76624" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="150" cy="92" r="11" fill="#343a40"/>
+  <path d="M150 92 L206 104" stroke="#e76624" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="206" cy="104" r="8" fill="#343a40"/>
+  <path d="M206 104 L222 120" stroke="#343a40" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="224" cy="122" r="4" fill="#fff3bf"/>
+  <rect x="56" y="70" width="26" height="40" rx="3" fill="#343a40"/>
+  <circle cx="69" cy="82" r="4" fill="#2ecc71"/><circle cx="69" cy="96" r="4" fill="#e74c3c"/>
+</svg>

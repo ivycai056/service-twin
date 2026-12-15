@@ -1,0 +1,68 @@
+{
+  "note": "Plant-wide andon board (fictional values copied in form from the board at the Columbus plant). T.T. = target for the shift, P.T. = plan to this time, P.A. = produced so far, S.T. = stopped time today (min:s). Our reading of the column names. downtime_cost_per_min is an illustrative planning figure for the briefing agent.",
+  "lines": [
+    {
+      "line": "Assembly Line 5",
+      "tt": 24,
+      "pt": 13,
+      "pa": 12,
+      "st": "6:59",
+      "area": "C100-ASSY"
+    },
+    {
+      "line": "Mast Assembly",
+      "tt": 34,
+      "pt": 17,
+      "pa": 16,
+      "st": "22:28"
+    },
+    {
+      "line": "Frame Paint",
+      "tt": 49,
+      "pt": 25,
+      "pa": 25,
+      "st": "4:11",
+      "live": true,
+      "area": "C100-PAINT"
+    },
+    {
+      "line": "Mast Paint",
+      "tt": 50,
+      "pt": 21,
+      "pa": 25,
+      "st": "0:04",
+      "area": "C100-PAINT"
+    },
+    {
+      "line": "Frame Weld",
+      "tt": 24,
+      "pt": 13,
+      "pa": 11,
+      "st": "2:18",
+      "area": "C100-FRAME"
+    },
+    {
+      "line": "Mast Weld",
+      "tt": 35,
+      "pt": 18,
+      "pa": 19,
+      "st": "0:21",
+      "area": "C100-MAST"
+    },
+    {
+      "line": "CVI",
+      "tt": 24,
+      "pt": 13,
+      "pa": 11,
+      "st": "17:28"
+    },
+    {
+      "line": "Buy-Off",
+      "tt": 24,
+      "pt": 12,
+      "pa": 14,
+      "st": "16:59"
+    }
+  ],
+  "downtime_cost_per_min": 310
+}

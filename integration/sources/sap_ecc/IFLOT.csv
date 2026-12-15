@@ -1,0 +1,13 @@
+TPLNR,PLTXT
+C100-MAST-WC07,"Mast weld line, cell 7"
+C100-FRAME-PB02,"Frame forming line, press brake 2"
+G200-FRAME-PB01,"Frame forming line, press brake 1"
+C100-MAST,Mast weld line
+C100-FRAME,Frame forming line
+C100-PAINT,Paint and powder coat line
+C100-ASSY,Final assembly line
+C100-MRO,Maintenance shop and storeroom
+C100-SHIP,Shipping dock
+G200-FRAME,Frame forming line
+G200-ASSY,Final assembly line
+G200-MRO,Maintenance shop and storeroom

@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "SourceNode": "ns=2;s=C100.MAST.WC07.PLC",
+      "EventType": "AlarmConditionType",
+      "ConditionName": "ALM_2214",
+      "Message": "WIRE FEED DRIVE OVERCURRENT",
+      "Severity": 800,
+      "Time": "2026-12-09T13:41:00Z"
+    },
+    {
+      "SourceNode": "ns=2;s=C100.FRAME.PB02.PLC",
+      "EventType": "AlarmConditionType",
+      "ConditionName": "ALM_0731",
+      "Message": "MAIN SYSTEM PRESSURE LOW",
+      "Severity": 900,
+      "Time": "2026-12-09T06:12:00Z"
+    },
+    {
+      "SourceNode": "ns=2;s=G200.FRAME.PB01.PLC",
+      "EventType": "AlarmConditionType",
+      "ConditionName": "ALM_0731",
+      "Message": "MAIN SYSTEM PRESSURE LOW",
+      "Severity": 900,
+      "Time": "2026-12-08T21:30:00Z"
+    }
+  ]
+}

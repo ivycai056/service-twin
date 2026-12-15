@@ -1,0 +1,2488 @@
+{
+ "note": "SANDBOX export of the Plant 5 MES unit genealogy. Read-only. Readings come from the plant OPC UA gateway; stops from the andon system. Spec limits are illustrative.",
+ "plant": "C100",
+ "plant_name": "Columbus Plant 5",
+ "exported": "2026-12-08T10:45:00-05:00",
+ "units": [
+  {
+   "serial": "P5-60958",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1328811",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-11-17T06:50:00-05:00",
+     "end": "2026-11-17T07:56:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 246.3,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 10.0,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-11-17T08:09:00-05:00",
+     "end": "2026-11-17T09:54:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 49.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 69.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 184.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-11-17T07:05:00-05:00",
+     "end": "2026-11-17T08:09:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 251.6,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.8,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-11-17T08:20:00-05:00",
+     "end": "2026-11-17T09:42:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 53.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 70.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 181.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-11-17T10:16:00-05:00",
+     "end": "2026-11-17T11:28:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-11-17T11:30:00-05:00",
+     "end": "2026-11-17T14:03:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1178.9,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.0,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-11-17T14:11:00-05:00",
+     "end": "2026-11-17T14:49:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-11-17T15:10:00-05:00",
+     "end": "2026-11-17T15:35:00-05:00",
+     "shift": "B",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "done",
+     "start": "2026-11-18T06:44:00-05:00",
+     "end": "2026-11-18T07:09:00-05:00",
+     "shift": "A",
+     "readings": []
+    }
+   ],
+   "status": "shipped",
+   "at": "Shipped",
+   "ship_to": "Dealer stock"
+  },
+  {
+   "serial": "P5-60972",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1328840",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-11-18T12:59:00-05:00",
+     "end": "2026-11-18T14:16:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 236.9,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.3,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-11-18T14:27:00-05:00",
+     "end": "2026-11-18T16:02:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 68,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 57,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 187.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-11-18T13:26:00-05:00",
+     "end": "2026-11-18T14:23:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 256.6,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.9,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-11-18T14:39:00-05:00",
+     "end": "2026-11-18T16:08:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 53.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 66.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 186.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-11-18T16:32:00-05:00",
+     "end": "2026-11-18T17:25:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-11-18T17:40:00-05:00",
+     "end": "2026-11-18T20:08:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1180.0,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.9,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-11-18T20:36:00-05:00",
+     "end": "2026-11-18T21:14:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-11-18T21:31:00-05:00",
+     "end": "2026-11-18T21:54:00-05:00",
+     "shift": "B",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "done",
+     "start": "2026-11-19T13:05:00-05:00",
+     "end": "2026-11-19T13:22:00-05:00",
+     "shift": "A",
+     "readings": []
+    }
+   ],
+   "status": "shipped",
+   "at": "Shipped",
+   "ship_to": "Northwind Logistics, Indianapolis"
+  },
+  {
+   "serial": "P5-61003",
+   "brand": "RY",
+   "model": "4260",
+   "order": "1329102",
+   "plant": "C100",
+   "dealer": "D2",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-11-20T07:44:00-05:00",
+     "end": "2026-11-20T08:51:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 252.2,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.5,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-11-20T09:12:00-05:00",
+     "end": "2026-11-20T10:44:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 61.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 76.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 188.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-11-20T08:09:00-05:00",
+     "end": "2026-11-20T09:03:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 236.5,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.7,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-11-20T09:08:00-05:00",
+     "end": "2026-11-20T10:41:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 57.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 77.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 186.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-11-20T10:56:00-05:00",
+     "end": "2026-11-20T11:49:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-11-20T12:28:00-05:00",
+     "end": "2026-11-20T15:06:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1181.2,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.1,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-11-20T15:09:00-05:00",
+     "end": "2026-11-20T15:59:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-11-20T16:02:00-05:00",
+     "end": "2026-11-20T16:27:00-05:00",
+     "shift": "B",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "done",
+     "start": "2026-11-21T07:47:00-05:00",
+     "end": "2026-11-21T08:02:00-05:00",
+     "shift": "A",
+     "readings": []
+    }
+   ],
+   "status": "shipped",
+   "at": "Shipped",
+   "ship_to": "Dealer stock"
+  },
+  {
+   "serial": "P5-61178",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1330311",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-07T06:40:00-05:00",
+     "end": "2026-12-07T07:50:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 249.7,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.8,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-07T08:06:00-05:00",
+     "end": "2026-12-07T09:51:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 48.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 73.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 185.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-07T06:54:00-05:00",
+     "end": "2026-12-07T07:55:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 246.7,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.7,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-07T08:11:00-05:00",
+     "end": "2026-12-07T09:49:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 52.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 69.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 190.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-07T10:02:00-05:00",
+     "end": "2026-12-07T10:54:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-12-07T11:17:00-05:00",
+     "end": "2026-12-07T13:39:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1182.6,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.0,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-12-07T14:05:00-05:00",
+     "end": "2026-12-07T14:49:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-12-07T15:01:00-05:00",
+     "end": "2026-12-07T15:36:00-05:00",
+     "shift": "B",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Finished goods, ready to ship"
+  },
+  {
+   "serial": "P5-61179",
+   "brand": "RY",
+   "model": "4260",
+   "order": "1330318",
+   "plant": "C100",
+   "dealer": "D2",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-07T07:34:00-05:00",
+     "end": "2026-12-07T08:53:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 248.4,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.8,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-07T08:59:00-05:00",
+     "end": "2026-12-07T10:44:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 58.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 66.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 185.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-07T07:45:00-05:00",
+     "end": "2026-12-07T08:45:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 253.5,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.4,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-07T09:00:00-05:00",
+     "end": "2026-12-07T10:27:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 48.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 71.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 184.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-07T10:46:00-05:00",
+     "end": "2026-12-07T11:58:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-12-07T12:14:00-05:00",
+     "end": "2026-12-07T14:56:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1179.4,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.4,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-12-07T14:59:00-05:00",
+     "end": "2026-12-07T15:56:00-05:00",
+     "shift": "B",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-12-07T15:59:00-05:00",
+     "end": "2026-12-07T16:26:00-05:00",
+     "shift": "B",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Finished goods, ready to ship"
+  },
+  {
+   "serial": "P5-61180",
+   "brand": "TM",
+   "model": "8FBAY20U",
+   "order": "1330326",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "FRENCH & SPANISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-07T23:55:00-05:00",
+     "end": "2026-12-08T00:58:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 243.9,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.4,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-08T01:19:00-05:00",
+     "end": "2026-12-08T02:50:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 49.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 75.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 188.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T00:24:00-05:00",
+     "end": "2026-12-08T01:17:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 254.8,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.7,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-08T01:22:00-05:00",
+     "end": "2026-12-08T02:59:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 51.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 74.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 188.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-08T03:09:00-05:00",
+     "end": "2026-12-08T04:08:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-12-08T04:43:00-05:00",
+     "end": "2026-12-08T07:25:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1181.1,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.8,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "FRENCH & SPANISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-12-08T07:21:00-05:00",
+     "end": "2026-12-08T08:00:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-12-08T08:14:00-05:00",
+     "end": "2026-12-08T08:46:00-05:00",
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Finished goods, ready to ship"
+  },
+  {
+   "serial": "P5-61181",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1330349",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-08T00:50:00-05:00",
+     "end": "2026-12-08T01:54:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 245.4,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.8,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-08T02:14:00-05:00",
+     "end": "2026-12-08T03:44:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 57.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 64.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 189.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T01:10:00-05:00",
+     "end": "2026-12-08T01:57:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 255.2,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.8,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-08T02:15:00-05:00",
+     "end": "2026-12-08T03:38:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 49.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 67.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 186.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-08T04:05:00-05:00",
+     "end": "2026-12-08T04:57:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "done",
+     "start": "2026-12-08T05:29:00-05:00",
+     "end": "2026-12-08T08:08:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Counterweight lifter position",
+       "value": 1179.1,
+       "unit": "mm",
+       "low": 1175,
+       "high": 1185
+      },
+      {
+       "name": "Counterweight rotate position",
+       "value": 51.8,
+       "unit": "deg",
+       "low": 50.5,
+       "high": 52.5
+      },
+      {
+       "name": "Decal language",
+       "value": "ENGLISH",
+       "unit": "",
+       "low": null,
+       "high": null
+      },
+      {
+       "name": "Steer cable",
+       "value": "18AR05",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "done",
+     "start": "2026-12-08T08:23:00-05:00",
+     "end": "2026-12-08T09:07:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "CVI checklist",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "done",
+     "start": "2026-12-08T09:19:00-05:00",
+     "end": "2026-12-08T09:58:00-05:00",
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Finished goods, ready to ship"
+  },
+  {
+   "serial": "P5-61182",
+   "brand": "RY",
+   "model": "4260",
+   "order": "1330367",
+   "plant": "C100",
+   "dealer": "D2",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-08T03:43:00-05:00",
+     "end": "2026-12-08T05:02:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 253.3,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 10.0,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-08T05:05:00-05:00",
+     "end": "2026-12-08T06:46:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 56.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 63.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 180.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T03:58:00-05:00",
+     "end": "2026-12-08T05:04:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 240.5,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.4,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-08T05:02:00-05:00",
+     "end": "2026-12-08T06:39:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 50.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 67.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 189.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-08T06:59:00-05:00",
+     "end": "2026-12-08T08:05:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "in_progress",
+     "start": "2026-12-08T08:20:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Assembly Line 5"
+  },
+  {
+   "serial": "P5-61183",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1330381",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-08T05:23:00-05:00",
+     "end": "2026-12-08T06:26:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 237.6,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.9,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-08T06:55:00-05:00",
+     "end": "2026-12-08T08:25:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 48.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 74.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 185.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T05:40:00-05:00",
+     "end": "2026-12-08T06:34:00-05:00",
+     "shift": "C",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 246.8,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.5,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-08T06:50:00-05:00",
+     "end": "2026-12-08T08:31:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 50.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 66.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 189.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "done",
+     "start": "2026-12-08T08:45:00-05:00",
+     "end": "2026-12-08T09:37:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Mast bolt torque check",
+       "value": "Pass",
+       "unit": "",
+       "low": null,
+       "high": null
+      }
+     ]
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "in_progress",
+     "start": "2026-12-08T10:10:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Assembly Line 5"
+  },
+  {
+   "serial": "P5-61184",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1330394",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-08T06:41:00-05:00",
+     "end": "2026-12-08T07:59:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 254.9,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.5,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "done",
+     "start": "2026-12-08T08:07:00-05:00",
+     "end": "2026-12-08T09:44:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 60.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 69.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 180.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T07:14:00-05:00",
+     "end": "2026-12-08T08:16:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 247.8,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.4,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "done",
+     "start": "2026-12-08T08:10:00-05:00",
+     "end": "2026-12-08T09:46:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Booth 2 humidity",
+       "value": 50.0,
+       "unit": "% RH",
+       "low": 40,
+       "high": 65
+      },
+      {
+       "name": "Dry film thickness",
+       "value": 68.0,
+       "unit": "µm",
+       "low": 60,
+       "high": null
+      },
+      {
+       "name": "Cure oven temperature",
+       "value": 184.0,
+       "unit": "°C",
+       "low": 175,
+       "high": 195
+      }
+     ]
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "in_progress",
+     "start": "2026-12-08T10:02:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Mast Assembly"
+  },
+  {
+   "serial": "P5-61185",
+   "brand": "RY",
+   "model": "4260",
+   "order": "1330402",
+   "plant": "C100",
+   "dealer": "D2",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "done",
+     "start": "2026-12-08T08:16:00-05:00",
+     "end": "2026-12-08T09:22:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 244.1,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.6,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "in_progress",
+     "start": "2026-12-08T09:29:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "done",
+     "start": "2026-12-08T08:33:00-05:00",
+     "end": "2026-12-08T09:24:00-05:00",
+     "shift": "A",
+     "readings": [
+      {
+       "name": "Weld current",
+       "value": 236.6,
+       "unit": "A",
+       "low": 230,
+       "high": 260
+      },
+      {
+       "name": "Wire feed",
+       "value": 9.6,
+       "unit": "m/min",
+       "low": 9.2,
+       "high": 10.4
+      }
+     ]
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "in_progress",
+     "start": "2026-12-08T09:42:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Frame Paint line + Mast Paint line"
+  },
+  {
+   "serial": "P5-61186",
+   "brand": "TM",
+   "model": "8FBA20U",
+   "order": "1330415",
+   "plant": "C100",
+   "dealer": "D1",
+   "decal": "ENGLISH",
+   "steps": [
+    {
+     "code": "FW",
+     "name": "Frame weld",
+     "area": "C100-FRAME-WELD",
+     "station": "Frame weld cell 3",
+     "status": "in_progress",
+     "start": "2026-12-08T09:58:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "FP",
+     "name": "Frame paint",
+     "area": "C100-PAINT",
+     "station": "Frame Paint line",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "MW",
+     "name": "Mast weld",
+     "area": "C100-MAST-WELD",
+     "station": "Mast weld cell 7",
+     "status": "in_progress",
+     "start": "2026-12-08T10:13:00-05:00",
+     "end": null,
+     "shift": "A",
+     "readings": []
+    },
+    {
+     "code": "MP",
+     "name": "Mast paint",
+     "area": "C100-MAST-PAINT",
+     "station": "Mast Paint line",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "MA",
+     "name": "Mast assembly",
+     "area": "C100-MAST-ASSY",
+     "station": "Mast Assembly",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TA",
+     "name": "Truck assembly",
+     "area": "C100-ASSY",
+     "station": "Assembly Line 5",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "CVI",
+     "name": "Completed vehicle inspection",
+     "area": "C100-CVI",
+     "station": "CVI",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "TD",
+     "name": "Touch-up and decal",
+     "area": "C100-TD",
+     "station": "Touch-up and decal",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    },
+    {
+     "code": "SHIP",
+     "name": "Ship",
+     "area": "C100-SHIP",
+     "station": "Shipping dock",
+     "status": "pending",
+     "start": null,
+     "end": null,
+     "shift": null,
+     "readings": []
+    }
+   ],
+   "status": "in_plant",
+   "at": "Frame weld cell 3 + Mast weld cell 7"
+  }
+ ],
+ "stops": [
+  {
+   "area": "C100-PAINT",
+   "start": "2026-11-18T14:58:00-05:00",
+   "seconds": 251,
+   "reason": "Booth 2 humidity high; line held, then restarted by the line lead"
+  },
+  {
+   "area": "C100-MAST-ASSY",
+   "start": "2026-12-08T09:42:00-05:00",
+   "seconds": 1348,
+   "reason": "Mast channel kit short at P7"
+  },
+  {
+   "area": "C100-ASSY",
+   "start": "2026-12-08T08:15:00-05:00",
+   "seconds": 419,
+   "reason": "Counterweight install fault, lifter re-homed"
+  },
+  {
+   "area": "C100-FRAME-WELD",
+   "start": "2026-12-08T07:05:00-05:00",
+   "seconds": 138,
+   "reason": "Fixture clamp sensor fault"
+  },
+  {
+   "area": "C100-CVI",
+   "start": "2026-12-07T10:20:00-05:00",
+   "seconds": 1048,
+   "reason": "CVI3 waiting for a proficient inspector"
+  }
+ ]
+}

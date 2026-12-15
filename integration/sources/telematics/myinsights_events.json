@@ -1,0 +1,20 @@
+[
+  {
+    "vehicleId": "D-88021",
+    "eventCode": "HYD-PM-OC",
+    "severity": "HIGH",
+    "occurredAt": "2026-12-08T14:14:00Z"
+  },
+  {
+    "vehicleId": "D-88140",
+    "eventCode": "HYD-PM-OC",
+    "severity": "HIGH",
+    "occurredAt": "2026-12-07T19:40:00Z"
+  },
+  {
+    "vehicleId": "D-88021",
+    "eventCode": "TILT-99",
+    "severity": "LOW",
+    "occurredAt": "2026-12-08T13:02:00Z"
+  }
+]

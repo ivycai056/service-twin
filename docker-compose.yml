@@ -1,0 +1,10 @@
+# Local run of the container: docker compose up, then open http://localhost:8000
+services:
+  servicetwin:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    volumes: [servicetwin-data:/data]
+    restart: unless-stopped
+volumes:
+  servicetwin-data:

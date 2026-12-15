@@ -1,0 +1,14 @@
+{
+  "alarms": [
+    {
+      "device": {
+        "id": "D-51307"
+      },
+      "alarm": {
+        "code": "E027",
+        "text": "PUMP MTR OVERCURRENT"
+      },
+      "time": "2026-12-08T15:02:00Z"
+    }
+  ]
+}

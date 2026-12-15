@@ -1,0 +1,41 @@
+{
+  "value": [
+    {
+      "bookableresourceid": "T-MARCUS",
+      "name": "Marcus Lee",
+      "tmh_dealer": "D1",
+      "tmh_userupn": "marcus.lee@tmhna-demo.example",
+      "msdyn_startlocationlatitude": 39.5091,
+      "msdyn_startlocationlongitude": -86.16
+    },
+    {
+      "bookableresourceid": "T-LUIS",
+      "name": "Luis Ortega",
+      "tmh_dealer": "D1",
+      "msdyn_startlocationlatitude": 39.9439,
+      "msdyn_startlocationlongitude": -86.16
+    },
+    {
+      "bookableresourceid": "T-PRIYA",
+      "name": "Priya Nair",
+      "tmh_dealer": "D1",
+      "msdyn_startlocationlatitude": 39.857,
+      "msdyn_startlocationlongitude": -86.16
+    },
+    {
+      "bookableresourceid": "T-SOFIA",
+      "name": "Sofia Ramirez",
+      "tmh_dealer": "D2",
+      "tmh_userupn": "sofia.ramirez@tmhna-demo.example",
+      "msdyn_startlocationlatitude": 39.9004,
+      "msdyn_startlocationlongitude": -86.16
+    },
+    {
+      "bookableresourceid": "T-KEN",
+      "name": "Ken Wu",
+      "tmh_dealer": "D2",
+      "msdyn_startlocationlatitude": 39.712,
+      "msdyn_startlocationlongitude": -86.16
+    }
+  ]
+}

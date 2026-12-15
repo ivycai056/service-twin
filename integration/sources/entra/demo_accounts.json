@@ -1,0 +1,71 @@
+{
+  "note": "Demo only: which accounts the sign-in page lists, in order, with a label. v30: the sign-in page lists only the five accounts marked main (one connected agent thread: field technicians (Toyota and Raymond) -> service manager -> line lead -> integration administrator). The rest are in the presenter tools under Other roles. Not part of the Entra ID export.",
+  "accounts": [
+    {
+      "email": "marcus.lee@tmhna-demo.example",
+      "label": "1 · Toyota field technician: fault to fix, tells the plant",
+      "role": "tech",
+      "main": true
+    },
+    {
+      "email": "sofia.ramirez@tmhna-demo.example",
+      "label": "2 · Raymond field technician: Raymond trucks, same agents",
+      "role": "tech",
+      "main": true
+    },
+    {
+      "email": "dana.brooks@tmhna-demo.example",
+      "label": "3 · Service manager: approves the part over the agent's limits",
+      "role": "manager",
+      "main": true
+    },
+    {
+      "email": "rosa.delgado@tmhna-demo.example",
+      "label": "4 · Line lead, Frame Paint: the plant agents act on it",
+      "role": "lead",
+      "main": true
+    },
+    {
+      "email": "morgan.ellis@tmhna-demo.example",
+      "label": "5 · Integration administrator: the whole agent thread",
+      "role": "admin",
+      "main": true
+    },
+    {
+      "email": "avery.patel@northwind-demo.example",
+      "label": "Customer: mixed fleet",
+      "role": "customer",
+      "main": false
+    },
+    {
+      "email": "jordan.kim@northwind-demo.example",
+      "label": "Customer: Toyota only",
+      "role": "customer",
+      "main": false
+    },
+    {
+      "email": "riley.chen@northwind-demo.example",
+      "label": "Customer: Raymond only",
+      "role": "customer",
+      "main": false
+    },
+    {
+      "email": "andre.watkins@tmhna-demo.example",
+      "label": "Plant maintenance technician (factory machines)",
+      "role": "tech",
+      "main": false
+    },
+    {
+      "email": "greg.holt@tmhna-demo.example",
+      "label": "Plant maintenance supervisor (reviews the checkpoint pilot)",
+      "role": "manager",
+      "main": false
+    },
+    {
+      "email": "teresa.okafor@tmhna-demo.example",
+      "label": "Quality lead, Plant 5 CVI (unit build records)",
+      "role": "quality",
+      "main": false
+    }
+  ]
+}

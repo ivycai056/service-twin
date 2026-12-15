@@ -1,0 +1,42 @@
+{
+  "value": [
+    {
+      "msdyn_warehouseid": "D1-STOCK",
+      "msdyn_name": "Dealer D1 parts room",
+      "tmh_kind": "dealer",
+      "tmh_dealer": "D1",
+      "tmh_eta": "Same day"
+    },
+    {
+      "msdyn_warehouseid": "VAN-MARCUS",
+      "msdyn_name": "Marcus Lee's van",
+      "tmh_kind": "van",
+      "tmh_dealer": "D1",
+      "tmh_eta": "On site now",
+      "tmh_resource": "T-MARCUS"
+    },
+    {
+      "msdyn_warehouseid": "VAN-LUIS",
+      "msdyn_name": "Luis Ortega's van",
+      "tmh_kind": "van",
+      "tmh_dealer": "D1",
+      "tmh_eta": "About 1 hour",
+      "tmh_resource": "T-LUIS"
+    },
+    {
+      "msdyn_warehouseid": "D2-STOCK",
+      "msdyn_name": "Dealer D2 parts room",
+      "tmh_kind": "dealer",
+      "tmh_dealer": "D2",
+      "tmh_eta": "Same day"
+    },
+    {
+      "msdyn_warehouseid": "VAN-SOFIA",
+      "msdyn_name": "Sofia Ramirez's van",
+      "tmh_kind": "van",
+      "tmh_dealer": "D2",
+      "tmh_eta": "On site now",
+      "tmh_resource": "T-SOFIA"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "procedures": [
+    {
+      "id": "RP-118",
+      "title": "Hydraulic pump motor replacement",
+      "tmh_model": "EC-30",
+      "tmh_assembly": "HS-30",
+      "source_document": "Service Manual SM-EC30, section 6.2",
+      "steps": [
+        "Lower forks fully and relieve hydraulic pressure",
+        "Lock out / tag out and disconnect the battery",
+        "Measure motor current at the controller with the diagnostic tool",
+        "Inspect the motor connector and terminals for heat damage",
+        "Replace the pump motor if current stays above spec; torque bolts to spec",
+        "Clear code E-27 and run a lift test under load"
+      ],
+      "assistant_sample": "For E-27 the manual points to the hydraulic pump motor first, then its power connector. Measure motor current before replacing parts.",
+      "notes": [
+        "Floor plate screws differ on cold-storage units (operator note)"
+      ],
+      "diag_label": "measure motor current",
+      "diag_example": "For example: motor current 210 A at full lift; spec is 150 A"
+    },
+    {
+      "id": "RP-240",
+      "title": "Hydraulic unit pump motor check",
+      "tmh_model": "RR-50",
+      "tmh_assembly": "HY-50",
+      "source_document": "Service Manual SM-RR50, section 5.4",
+      "steps": [
+        "Lower the mast and relieve hydraulic pressure",
+        "Lock out / tag out the truck",
+        "Read pump motor current on the display diagnostics",
+        "Inspect motor terminals and the contactor",
+        "Replace the pump motor if current stays above spec",
+        "Clear the code, bleed the system and run a lift test"
+      ],
+      "assistant_sample": "For this over-current code the manual lists the pump motor and the motor contactor. Check the contactor first on trucks over 4,000 hours.",
+      "notes": [
+        "Mast guard bolts are metric on this model (operator note)"
+      ],
+      "diag_label": "read pump motor current",
+      "diag_example": "For example: pump motor 195 A on lift; spec is 150 A"
+    },
+    {
+      "id": "RP-410",
+      "title": "Wire feeder drive motor replacement",
+      "tmh_model": "RW-400",
+      "tmh_assembly": "WF-400",
+      "source_document": "Kessler RW-400 maintenance manual, section 8.3, and Columbus SOP-WLD-017",
+      "steps": [
+        "Stop the cell, move the robot to its service position and open the cell gate",
+        "Lock out the robot controller and the welding power source; verify zero energy",
+        "Measure feed motor current with the drive diagnostic at the set wire speed",
+        "Inspect the liner and feed rolls for kinks, wear or debris",
+        "Replace the feed drive motor if current stays above spec; set roll tension",
+        "Remove lockout, clear alarm ALM_2214 and run a test weld on a scrap coupon"
+      ],
+      "assistant_sample": "For ALM_2214 the manual points to the wire feed drive motor, but a kinked or worn liner causes the same over-current. Check the liner and rolls before you replace the motor.",
+      "notes": [
+        "Cell 7 uses the 4.5 m liner, not the standard 3 m (operator note)"
+      ],
+      "diag_label": "measure feed motor current",
+      "diag_example": "For example: feed motor 6.8 A at 12 m/min; spec is 4.5 A"
+    },
+    {
+      "id": "RP-512",
+      "title": "Main hydraulic pump check and replacement",
+      "tmh_model": "PB-220",
+      "tmh_assembly": "HPU-220",
+      "source_document": "Brandt PB-220 service manual, section 4.1, and Columbus SOP-FRM-009",
+      "steps": [
+        "Lower the ram onto safety blocks and switch the press to setup mode",
+        "Lock out the main disconnect and bleed stored hydraulic pressure; verify zero pressure",
+        "Measure pump outlet pressure with the test gauge at the pump test port",
+        "Inspect the suction strainer and the relief valve for contamination",
+        "Replace the pump if outlet pressure stays below spec; refill and bleed",
+        "Remove lockout, clear alarm ALM_0731 and cycle the press with no part"
+      ],
+      "assistant_sample": "For ALM_0731 check the suction strainer first: a clogged strainer starves the pump and looks like pump failure. Replace the pump only if outlet pressure stays low with a clean strainer.",
+      "notes": [
+        "Use the 0 to 400 bar gauge from the maintenance crib; the 250 bar gauge will be damaged (operator note)"
+      ],
+      "diag_label": "measure pump outlet pressure",
+      "diag_example": "For example: 145 bar at the test port; spec is 210 bar"
+    }
+  ]
+}

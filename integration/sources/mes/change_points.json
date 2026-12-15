@@ -1,0 +1,12 @@
+{
+ "note": "Fictional 4M change points, modeled on the method, material and machine change control ledgers kept on paper at the department board. Seeded so the demo starts mid-shift.",
+ "flag_next_units": 3,
+ "changes": [
+  {"kind": "Man", "area": "C100-CVI", "step": "CVI", "ts": "2026-12-07T06:30:00-05:00", "by": "lead-q",
+   "description": "Sudden absence on CVI 3; covered by an associate at level 3 for the shift", "checks": "pass"},
+  {"kind": "Machine", "area": "C100-MAST-WELD", "step": "MW", "ts": "2026-12-08T07:00:00-05:00", "by": "mgr-p",
+   "description": "Mast weld cell 7: contact tip and liner replaced after the wire feed alarm (work order closed)", "checks": "open"},
+  {"kind": "Material", "area": "C100-PAINT", "step": "FP", "ts": "2026-12-08T06:40:00-05:00", "by": "lead-p",
+   "description": "Frame top coat: new supplier lot 26-1187 loaded (same specification, new lot)", "checks": "open"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "value": [
+    {
+      "_resource_value": "T-MARCUS",
+      "tmh_model": "EC-30",
+      "tmh_expires": "2027-06-30"
+    },
+    {
+      "_resource_value": "T-LUIS",
+      "tmh_model": "EC-30",
+      "tmh_expires": "2027-03-31"
+    },
+    {
+      "_resource_value": "T-PRIYA",
+      "tmh_model": "EC-20",
+      "tmh_expires": "2027-09-30"
+    },
+    {
+      "_resource_value": "T-SOFIA",
+      "tmh_model": "RR-50",
+      "tmh_expires": "2027-05-31"
+    },
+    {
+      "_resource_value": "T-KEN",
+      "tmh_model": "RR-50",
+      "tmh_expires": "2026-10-31"
+    }
+  ]
+}

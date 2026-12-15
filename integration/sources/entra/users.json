@@ -1,0 +1,115 @@
+{
+  "value": [
+    {
+      "employeeId": "tech-t",
+      "userPrincipalName": "marcus.lee@tmhna-demo.example",
+      "displayName": "Marcus Lee",
+      "jobTitle": "Toyota Field Technician",
+      "companyName": "Toyota dealer D1",
+      "groups": [
+        "TMHNA-Dealer-D1-Technicians"
+      ]
+    },
+    {
+      "employeeId": "tech-r",
+      "userPrincipalName": "sofia.ramirez@tmhna-demo.example",
+      "displayName": "Sofia Ramirez",
+      "jobTitle": "Raymond Field Technician",
+      "companyName": "Raymond dealer D2",
+      "groups": [
+        "TMHNA-Dealer-D2-Technicians"
+      ]
+    },
+    {
+      "employeeId": "manager",
+      "userPrincipalName": "dana.brooks@tmhna-demo.example",
+      "displayName": "Dana Brooks",
+      "jobTitle": "Dual-brand Service Manager",
+      "companyName": "Service region D3",
+      "groups": [
+        "TMHNA-Region-D3-ServiceManagers"
+      ]
+    },
+    {
+      "employeeId": "customer-t",
+      "userPrincipalName": "jordan.kim@northwind-demo.example",
+      "displayName": "Jordan Kim",
+      "jobTitle": "Fleet Manager (Toyota fleet)",
+      "companyName": "Northwind Logistics",
+      "groups": [
+        "TMHNA-B2C-C1-Toyota"
+      ]
+    },
+    {
+      "employeeId": "customer-r",
+      "userPrincipalName": "riley.chen@northwind-demo.example",
+      "displayName": "Riley Chen",
+      "jobTitle": "Fleet Manager (Raymond fleet)",
+      "companyName": "Northwind Logistics",
+      "groups": [
+        "TMHNA-B2C-C1-Raymond"
+      ]
+    },
+    {
+      "employeeId": "customer-m",
+      "userPrincipalName": "avery.patel@northwind-demo.example",
+      "displayName": "Avery Patel",
+      "jobTitle": "Operations Director (mixed fleet)",
+      "companyName": "Northwind Logistics",
+      "groups": [
+        "TMHNA-B2C-C1-Toyota",
+        "TMHNA-B2C-C1-Raymond"
+      ]
+    },
+    {
+      "employeeId": "admin",
+      "userPrincipalName": "morgan.ellis@tmhna-demo.example",
+      "displayName": "Morgan Ellis",
+      "jobTitle": "Integration Administrator",
+      "companyName": "TMHNA Enterprise IT",
+      "groups": [
+        "TMHNA-Integration-Admins"
+      ]
+    },
+    {
+      "employeeId": "tech-p",
+      "userPrincipalName": "andre.watkins@tmhna-demo.example",
+      "displayName": "Andre Watkins",
+      "jobTitle": "Maintenance Technician, Columbus plant",
+      "companyName": "Toyota Material Handling, Columbus plant",
+      "groups": [
+        "TMHNA-Plant-C100-Maintenance"
+      ]
+    },
+    {
+      "employeeId": "mgr-p",
+      "userPrincipalName": "greg.holt@tmhna-demo.example",
+      "displayName": "Greg Holt",
+      "jobTitle": "Maintenance Supervisor, Columbus plant",
+      "companyName": "Toyota Material Handling, Columbus plant",
+      "groups": [
+        "TMHNA-Plant-C100-MaintSupervisors"
+      ]
+    },
+    {
+      "employeeId": "lead-p",
+      "userPrincipalName": "rosa.delgado@tmhna-demo.example",
+      "displayName": "Rosa Delgado",
+      "jobTitle": "Line lead, Columbus main assembly",
+      "companyName": "Toyota Material Handling, Columbus plant",
+      "groups": [
+        "TMHNA-Plant-C100-LineLeads"
+      ]
+    },
+    {
+      "employeeId": "lead-q",
+      "userPrincipalName": "teresa.okafor@tmhna-demo.example",
+      "displayName": "Teresa Okafor",
+      "jobTitle": "QA inspector, final inspection, Columbus",
+      "companyName": "Columbus, Indiana plant",
+      "groups": [
+        "TMHNA-Plant-C100-Quality"
+      ]
+    }
+  ]
+}

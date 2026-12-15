@@ -1,0 +1,29 @@
+{
+  "value": [
+    {
+      "_msdyn_warehouse_value": "D1-STOCK",
+      "tmh_matnr": "100-2345B",
+      "msdyn_qtyonhand": 0
+    },
+    {
+      "_msdyn_warehouse_value": "VAN-MARCUS",
+      "tmh_matnr": "100-2345B",
+      "msdyn_qtyonhand": 0
+    },
+    {
+      "_msdyn_warehouse_value": "VAN-LUIS",
+      "tmh_matnr": "100-2345B",
+      "msdyn_qtyonhand": 1
+    },
+    {
+      "_msdyn_warehouse_value": "D2-STOCK",
+      "tmh_matnr": "R-778",
+      "msdyn_qtyonhand": 1
+    },
+    {
+      "_msdyn_warehouse_value": "VAN-SOFIA",
+      "tmh_matnr": "R-778",
+      "msdyn_qtyonhand": 0
+    }
+  ]
+}

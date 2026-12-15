@@ -1,0 +1,37 @@
+openapi: 3.0.3
+info: {title: Service Twin v22 unit build record API, version: '22'}
+paths:
+  /api/units:
+    post: {summary: List units with flags and the coverage summary (plant roles), responses: {'200': {description: units}}}
+  /api/units/detail:
+    post:
+      summary: One unit's build record
+      requestBody: {content: {application/json: {schema: {type: object, required: [unit], properties: {unit: {type: string}}}}}}
+      responses: {'200': {description: unit}, '403': {description: out of scope}, '404': {description: unknown unit}}
+  /api/units/change:
+    post:
+      summary: Log a 4M change point (flags next 3 units through the area)
+      requestBody: {content: {application/json: {schema: {type: object, required: [kind, area, description],
+        properties: {kind: {enum: [Man, Method, Material, Machine]}, area: {type: string}, description: {type: string, minLength: 15}}}}}}
+      responses: {'200': {description: created}, '400': {description: field errors}}
+  /api/units/check:
+    post:
+      summary: Record an extra CVI check result
+      requestBody: {content: {application/json: {schema: {type: object, required: [id, result],
+        properties: {id: {type: integer}, result: {enum: [pass, fail]}, note: {type: string}}}}}}
+  /api/units/absence:
+    post:
+      summary: Mark an associate absent or present today (planned or sudden)
+  /api/units/watch:
+    post:
+      summary: Turn a field finding into a CVI watch item
+  /api/units/suggest:
+    post:
+      summary: AI cause suggestion for a unit defect (live model or rules fallback)
+      responses: {'200': {description: 'candidates[] with evidence ids, source: live|rules'}}
+  /api/units/decide:
+    post:
+      summary: Confirm or reject a suggested cause (person decides)
+# Emulated MES (SANDBOX) contract, consumed read-only by integration/mes.py
+x-mes:
+  GET /units?plant=C100: {returns: '[{serial, model, brand, order, status, steps[], stops[]}]'}

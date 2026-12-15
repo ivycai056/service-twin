@@ -1,0 +1,149 @@
+{
+  "note": "Frame Paint line at the Columbus plant (fictional values, modeled on the plant-wide andon board). Signals come from the plant OPC UA gateway and line cameras; the Line Watch agent only reads them.",
+  "id": "C100-PAINT",
+  "name": "Frame Paint",
+  "plant": "C100",
+  "conveyor": "Overhead power-and-free conveyor",
+  "carriers": 14,
+  "takt_seconds": 49,
+  "demo_seconds_per_frame": 12,
+  "downtime_cost_per_min": 310,
+  "stations": [
+    {
+      "id": "LOAD",
+      "name": "Load",
+      "at": 0.0
+    },
+    {
+      "id": "WASH",
+      "name": "Pretreat wash",
+      "at": 0.12
+    },
+    {
+      "id": "B1",
+      "name": "Booth 1 \u00b7 primer",
+      "at": 0.3
+    },
+    {
+      "id": "B2",
+      "name": "Booth 2 \u00b7 top coat",
+      "at": 0.46
+    },
+    {
+      "id": "FLASH",
+      "name": "Flash-off",
+      "at": 0.6
+    },
+    {
+      "id": "OVEN",
+      "name": "Cure oven",
+      "at": 0.72
+    },
+    {
+      "id": "UNLOAD",
+      "name": "Unload and inspect",
+      "at": 0.9
+    }
+  ],
+  "sensors": [
+    {
+      "id": "CAM-P1",
+      "kind": "Vision camera",
+      "station": "B1",
+      "what": "Frame position and hang angle on each carrier"
+    },
+    {
+      "id": "TH-B2",
+      "kind": "Temperature and humidity",
+      "station": "B2",
+      "what": "Booth air conditions"
+    },
+    {
+      "id": "DFT-U1",
+      "kind": "Film thickness gauge",
+      "station": "UNLOAD",
+      "what": "Dry paint thickness on each frame"
+    },
+    {
+      "id": "PX-OV",
+      "kind": "Proximity sensors",
+      "station": "OVEN",
+      "what": "Gap between carriers at the oven entry"
+    },
+    {
+      "id": "VFD-1",
+      "kind": "Conveyor drive",
+      "station": "LOAD",
+      "what": "Drive motor current and speed"
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-1",
+      "sensor": "CAM-P1",
+      "station": "B1",
+      "carrier": 7,
+      "recommend": "hold",
+      "confidence": 0.93,
+      "title": "Frame on carrier {carrier} is hanging off-level",
+      "detail": "The frame is tilted 9.2\u00b0 (limit 4\u00b0). At this speed it reaches the Booth 1 entry shield in about 40 seconds and could strike it.",
+      "evidence": [
+        "Camera CAM-P1: hang angle 9.2\u00b0, limit 4\u00b0",
+        "Same carrier was re-hung at load 6 minutes ago",
+        "Last 50 frames: all under 2\u00b0"
+      ],
+      "if_ignored": "Frame strikes the booth shield: damaged frame and shield, booth clean-up, about 25 minutes down.",
+      "action": "Hold the line before Booth 1, re-hang the frame on carrier {carrier}, then restart."
+    },
+    {
+      "id": "OBS-2",
+      "sensor": "TH-B2",
+      "station": "B2",
+      "carrier": 10,
+      "recommend": "hold",
+      "confidence": 0.86,
+      "title": "Top coat is going on thin: booth humidity is high",
+      "detail": "Booth 2 humidity has been 71% for 6 minutes (spec 40 to 65%). Dry film thickness on the last three frames fell to 58, 55 and 52 \u00b5m (minimum 60 \u00b5m).",
+      "evidence": [
+        "TH-B2: 71% relative humidity for 6 min, spec 40 to 65%",
+        "DFT-U1: 58, 55, 52 \u00b5m, minimum 60 \u00b5m",
+        "Booth air unit alarm cleared 20 min ago"
+      ],
+      "if_ignored": "Frames fail paint inspection at CVI and need stripping and repainting, about 45 minutes of rework per frame.",
+      "action": "Hold frames at flash-off, have maintenance check the Booth 2 air unit, re-check humidity, then restart."
+    },
+    {
+      "id": "OBS-3",
+      "sensor": "VFD-1",
+      "station": "LOAD",
+      "carrier": null,
+      "recommend": "run",
+      "confidence": 0.78,
+      "title": "Conveyor drive current is creeping up",
+      "detail": "Drive current is 18% above its 30-day normal and rising slowly. No risk to frames today.",
+      "evidence": [
+        "VFD-1: 14.2 A, normal 12.0 A",
+        "Rising about 0.4 A per hour since shift start",
+        "Similar pattern last March: a chain lubricator ran dry"
+      ],
+      "if_ignored": "Likely chain wear or lubrication issue within days; no immediate risk.",
+      "action": "Keep running. Ask maintenance to check the chain lubricator at the next break."
+    },
+    {
+      "id": "OBS-4",
+      "sensor": "PX-OV",
+      "station": "OVEN",
+      "carrier": 12,
+      "recommend": "hold",
+      "confidence": 0.9,
+      "title": "Carriers bunching at the oven entry",
+      "detail": "The gap between carriers {prev} and {carrier} is 0.7 m (minimum 1.2 m). The oven stop is not releasing carriers on time.",
+      "evidence": [
+        "PX-OV: gap 0.7 m, minimum 1.2 m",
+        "Oven entry stop released 3 s late on the last 4 carriers"
+      ],
+      "if_ignored": "Carriers can collide inside the oven, where no one can reach them until it cools.",
+      "action": "Hold the line upstream of the oven, have maintenance check the oven entry stop, then restart."
+    }
+  ]
+}

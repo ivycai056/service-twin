@@ -1,0 +1,10 @@
+UnitNo,Mfr,ModelCode,SerialNbr,HourMtr,CustNo,CustName,ShipToSite,Latitude,Longitude,LastSvcDt,OpenWOs
+KL-2201,TOYOTA,EC30,EC30-52201,4120,K-118,Susquehanna Cold Storage,Susquehanna Cold Storage Harrisburg,40.27,-76.88,2026-11-19,0
+KL-2202,TOYOTA,EC30,EC30-52202,3876,K-118,Susquehanna Cold Storage,Susquehanna Cold Storage Harrisburg,40.27,-76.88,2026-11-19,1
+KL-2203,RAYMOND,RR50,RR50-73315,7012,K-204,Lancaster Paper Products,Lancaster Paper DC,40.04,-76.31,2026-10-02,0
+KL-2204,RAYMOND,RR50,RR50-73316,6890,K-204,Lancaster Paper Products,Lancaster Paper DC,40.04,-76.31,2026-10-02,0
+KL-2205,TOYOTA,EC30,EC30-52219,,K-311,York Building Supply,York Building Supply Yard 2,39.96,-76.73,2026-08-27,0
+KL-2206,TOYOTA,EC30,EC30-41042,6215,K-118,Susquehanna Cold Storage,Susquehanna Cold Storage Harrisburg,40.27,-76.88,2026-12-01,0
+KL-2207,CROWN,RC5500,1A499812,9120,K-204,Lancaster Paper Products,Lancaster Paper DC,40.04,-76.31,2026-09-14,0
+KL-2208,RAYMOND,RR50,RR50-73390,2210,K-311,York Building Supply,York Building Supply Yard 2,39.96,-76.73,2026-12-03,1
+KL-2209,TOYOTA,EC3O,EC30-52230,1450,K-311,York Building Supply,York Building Supply Yard 2,39.96,-76.73,2026-11-30,0

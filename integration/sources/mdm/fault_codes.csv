@@ -1,0 +1,4 @@
+CODE,TEXT,MATKL,LIKELIHOOD,SAFETY,HAZARD_LEVEL,HAZARD_TEXT
+E-27,Hydraulic pump motor over-current,HYD-PMOTOR,0.72,N,CAUTION,Hydraulic system under pressure. Lower the forks fully and relieve pressure before you open any line.
+WC-114,Wire feeder drive over-current,WLD-FEED,0.68,Y,WARNING,"Robot cell can move without warning. Lock out the robot controller and the welding power source, and verify zero energy before entering the cell."
+PB-031,Main hydraulic pressure low,PB-PUMP,0.64,Y,DANGER,"Crush hazard. A falling ram can kill. Lower the ram onto blocks, lock out, and bleed stored hydraulic pressure before reaching into the machine."

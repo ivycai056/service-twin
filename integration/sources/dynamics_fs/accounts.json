@@ -1,0 +1,14 @@
+{
+  "value": [
+    {
+      "accountid": "C1",
+      "name": "Northwind Logistics",
+      "tmh_goldenid": "GLD-000184"
+    },
+    {
+      "accountid": "C2",
+      "name": "Harbor Foods",
+      "tmh_goldenid": "GLD-000731"
+    }
+  ]
+}

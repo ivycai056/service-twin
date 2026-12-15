@@ -1,0 +1,62 @@
+{
+  "TMHNA-Dealer-D1-Technicians": {
+    "role": "tech",
+    "brands": "T",
+    "scope": "D1",
+    "realm": "workforce"
+  },
+  "TMHNA-Dealer-D2-Technicians": {
+    "role": "tech",
+    "brands": "R",
+    "scope": "D2",
+    "realm": "workforce"
+  },
+  "TMHNA-Region-D3-ServiceManagers": {
+    "role": "manager",
+    "brands": "TR",
+    "scope": "D1,D2,D7",
+    "realm": "workforce"
+  },
+  "TMHNA-B2C-C1-Toyota": {
+    "role": "customer",
+    "brands": "T",
+    "scope": "C1",
+    "realm": "customer"
+  },
+  "TMHNA-B2C-C1-Raymond": {
+    "role": "customer",
+    "brands": "R",
+    "scope": "C1",
+    "realm": "customer"
+  },
+  "TMHNA-Integration-Admins": {
+    "role": "admin",
+    "brands": "TR",
+    "scope": "*",
+    "realm": "workforce"
+  },
+  "TMHNA-Plant-C100-Maintenance": {
+    "role": "tech",
+    "brands": "T",
+    "scope": "C100",
+    "realm": "workforce"
+  },
+  "TMHNA-Plant-C100-MaintSupervisors": {
+    "role": "manager",
+    "brands": "T",
+    "scope": "C100",
+    "realm": "workforce"
+  },
+  "TMHNA-Plant-C100-LineLeads": {
+    "role": "lead",
+    "brands": "T",
+    "scope": "C100",
+    "realm": "workforce"
+  },
+  "TMHNA-Plant-C100-Quality": {
+    "role": "quality",
+    "brands": "TR",
+    "scope": "C100",
+    "realm": "workforce"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "KI-00412",
+      "type": "tip",
+      "status": "approved",
+      "author": "Ken Wu",
+      "tmh_dealer": "D2",
+      "tmh_brand": "RY",
+      "tmh_fault_code": "E-27",
+      "tmh_matkl": "HYD-PMOTOR",
+      "reviewed_by": "Aftermarket review (demo)",
+      "body": "Before replacing the motor, check the power terminal for heat discoloration. A loose terminal caused the same over-current code on two of our trucks."
+    },
+    {
+      "id": "KI-00520",
+      "type": "tip",
+      "status": "approved",
+      "author": "Mei Lin",
+      "tmh_dealer": "C100",
+      "tmh_brand": "TM",
+      "tmh_fault_code": "WC-114",
+      "tmh_matkl": "WLD-FEED",
+      "reviewed_by": "Columbus maintenance engineering",
+      "body": "Twice this year ALM_2214 was a kinked liner, not the motor. Pull the liner and roll it out on the bench before ordering a motor."
+    },
+    {
+      "id": "KI-00533",
+      "type": "tip",
+      "status": "approved",
+      "author": "Hannah Lowe",
+      "tmh_dealer": "G200",
+      "tmh_brand": "RY",
+      "tmh_fault_code": "PB-031",
+      "tmh_matkl": "PB-PUMP",
+      "reviewed_by": "Greene maintenance engineering",
+      "body": "On our PB-220 the low-pressure alarm came back after a pump swap because the suction strainer was half blocked. Change the strainer with the pump."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "note": "Fictional CVI and QA skills matrix for Columbus Plant 5, modeled on the format of the paper board in the department (process rank A/B/C, levels 1-4). Names are invented. Used for shift coverage only, never for performance review.",
+ "levels": {"1": "In training", "2": "Can do the process with help", "3": "Proficient", "4": "Expert, trainer level"},
+ "rule": {"proficient_level": 3, "safety_critical_min_present": 2, "plant_target_present": 3},
+ "processes": [
+  {"id": "CVI1", "name": "CVI 1 · frame and chassis", "rank": "C", "safety_critical": false},
+  {"id": "CVI2", "name": "CVI 2 · electrical and controls", "rank": "C", "safety_critical": true},
+  {"id": "CVI3", "name": "CVI 3 · mast, chains and hydraulics", "rank": "A", "safety_critical": true},
+  {"id": "VC1", "name": "VC 1 · visual cosmetic", "rank": "B", "safety_critical": false},
+  {"id": "CVSI", "name": "CVSI / QAI · final audit", "rank": "A", "safety_critical": true}
+ ],
+ "associates": [
+  {"id": "A1", "name": "Aisha Bello", "status": "Full time", "levels": {"CVI1": 4, "CVI2": 4, "CVI3": 3, "VC1": 2, "CVSI": 0}},
+  {"id": "A2", "name": "Kevin Tran", "status": "Full time", "levels": {"CVI1": 0, "CVI2": 4, "CVI3": 0, "VC1": 0, "CVSI": 4}},
+  {"id": "A3", "name": "Hannah Lindqvist", "status": "Full time", "levels": {"CVI1": 0, "CVI2": 0, "CVI3": 4, "VC1": 0, "CVSI": 0}},
+  {"id": "A4", "name": "Luis Ortega", "status": "Full time", "levels": {"CVI1": 0, "CVI2": 0, "CVI3": 0, "VC1": 4, "CVSI": 0}},
+  {"id": "A5", "name": "Brianna Moss", "status": "Full time", "levels": {"CVI1": 0, "CVI2": 0, "CVI3": 1, "VC1": 0, "CVSI": 4}},
+  {"id": "A6", "name": "Samuel Adeyemi", "status": "Full time", "levels": {"CVI1": 4, "CVI2": 0, "CVI3": 3, "VC1": 4, "CVSI": 4}},
+  {"id": "A7", "name": "Grace Whitfield", "status": "Full time", "levels": {"CVI1": 4, "CVI2": 0, "CVI3": 0, "VC1": 0, "CVSI": 0}}
+ ],
+ "absences": [
+  {"associate": "A3", "date": "2026-12-08", "kind": "sudden", "shift": "A"}
+ ]
+}

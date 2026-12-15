@@ -1,0 +1,147 @@
+{
+  "value": [
+    {
+      "msdyn_name": "SO-D1-1184",
+      "tmh_dealer": "D1",
+      "tmh_model": "EC-30",
+      "tmh_brand": "TM",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "100-2345",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 50,
+      "msdyn_timeclosed": "2026-09-14T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D1-1102",
+      "tmh_dealer": "D1",
+      "tmh_model": "EC-30",
+      "tmh_brand": "TM",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "100-2345",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 45,
+      "msdyn_timeclosed": "2026-07-02T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D4-0871",
+      "tmh_dealer": "D4",
+      "tmh_model": "EC-30",
+      "tmh_brand": "TM",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "100-2345B",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 40,
+      "msdyn_timeclosed": "2026-10-21T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D4-0790",
+      "tmh_dealer": "D4",
+      "tmh_model": "EC-30",
+      "tmh_brand": "TM",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [],
+      "tmh_cause": "connector",
+      "msdyn_totalestimatedduration": 25,
+      "msdyn_timeclosed": "2026-05-11T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D5-0412",
+      "tmh_dealer": "D5",
+      "tmh_model": "EC-30",
+      "tmh_brand": "TM",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "100-2345",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 55,
+      "msdyn_timeclosed": "2026-03-28T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D2-2210",
+      "tmh_dealer": "D2",
+      "tmh_model": "RR-50",
+      "tmh_brand": "RY",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "R-778",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 45,
+      "msdyn_timeclosed": "2026-11-03T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D2-2034",
+      "tmh_dealer": "D2",
+      "tmh_model": "RR-50",
+      "tmh_brand": "RY",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [],
+      "tmh_cause": "contactor",
+      "msdyn_totalestimatedduration": 30,
+      "msdyn_timeclosed": "2026-08-19T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D6-0355",
+      "tmh_dealer": "D6",
+      "tmh_model": "RR-50",
+      "tmh_brand": "RY",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "R-778",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 50,
+      "msdyn_timeclosed": "2026-06-07T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    },
+    {
+      "msdyn_name": "SO-D6-0301",
+      "tmh_dealer": "D6",
+      "tmh_model": "RR-50",
+      "tmh_brand": "RY",
+      "msdyn_primaryincidenttype": "E-27",
+      "msdyn_workorderproducts": [
+        {
+          "tmh_matnr": "R-778",
+          "msdyn_quantity": 1
+        }
+      ],
+      "tmh_cause": "",
+      "msdyn_totalestimatedduration": 40,
+      "msdyn_timeclosed": "2026-02-15T16:00:00Z",
+      "msdyn_systemstatus": 690970004
+    }
+  ]
+}

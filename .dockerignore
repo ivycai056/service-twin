@@ -1,0 +1,6 @@
+__pycache__/
+*.sqlite
+.env
+test_demo.py
+docs/
+hosted/

@@ -1,0 +1,40 @@
+{
+  "value": [
+    {
+      "msdyn_customerassetid": "ca-1042",
+      "msdyn_name": "T-1042",
+      "tmh_serial": "EC30-41042",
+      "tmh_brand": "TM",
+      "_msdyn_account_value": "C1",
+      "tmh_dealer": "D1",
+      "tmh_site": "Northwind DC Indianapolis",
+      "tmh_lat": 39.77,
+      "tmh_lon": -86.16,
+      "tmh_hourmeter": 6210
+    },
+    {
+      "msdyn_customerassetid": "ca-2088",
+      "msdyn_name": "R-2088",
+      "tmh_serial": "RR50-72088",
+      "tmh_brand": "RY",
+      "_msdyn_account_value": "C1",
+      "tmh_dealer": "D2",
+      "tmh_site": "Northwind DC Indianapolis",
+      "tmh_lat": 39.77,
+      "tmh_lon": -86.16,
+      "tmh_hourmeter": 4380
+    },
+    {
+      "msdyn_customerassetid": "ca-3090",
+      "msdyn_name": "T-3090",
+      "tmh_serial": "EC30-43090",
+      "tmh_brand": "TM",
+      "_msdyn_account_value": "C2",
+      "tmh_dealer": "D4",
+      "tmh_site": "Harbor Foods, Louisville KY",
+      "tmh_lat": 38.25,
+      "tmh_lon": -85.76,
+      "tmh_hourmeter": 2950
+    }
+  ]
+}

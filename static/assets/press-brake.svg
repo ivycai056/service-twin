@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Hydraulic press brake">
+  <rect width="320" height="200" fill="#e9ecef"/>
+  <rect x="0" y="170" width="320" height="30" fill="#adb5bd"/>
+  <rect x="38" y="22" width="34" height="148" rx="4" fill="#1f4e79"/>
+  <rect x="248" y="22" width="34" height="148" rx="4" fill="#1f4e79"/>
+  <rect x="60" y="22" width="200" height="22" rx="3" fill="#2b6cb0"/>
+  <rect x="92" y="44" width="14" height="30" fill="#6c757d"/><rect x="214" y="44" width="14" height="30" fill="#6c757d"/>
+  <rect x="72" y="72" width="176" height="26" rx="2" fill="#f1c40f"/>
+  <path d="M72 98h176l-80 14h-16z" fill="#343a40"/>
+  <rect x="72" y="126" width="176" height="18" fill="#495057"/>
+  <rect x="150" y="116" width="20" height="10" fill="#343a40"/>
+  <rect x="72" y="144" width="176" height="26" fill="#6c757d"/>
+  <rect x="84" y="112" width="152" height="4" fill="#ced4da"/>
+  <g stroke="#e63946" stroke-width="3" stroke-dasharray="6 5"><line x1="30" y1="60" x2="30" y2="165"/><line x1="290" y1="60" x2="290" y2="165"/></g>
+  <rect x="268" y="96" width="30" height="40" rx="4" fill="#343a40"/>
+  <circle cx="283" cy="108" r="4" fill="#e63946"/><circle cx="283" cy="122" r="4" fill="#2ecc71"/>
+  <g fill="#111"><path d="M8 18h40l-20 30z" fill="#ffd100" stroke="#111" stroke-width="2"/><rect x="26" y="26" width="4" height="12"/><rect x="26" y="41" width="4" height="4"/></g>
+</svg>

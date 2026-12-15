@@ -1,0 +1,22 @@
+MATNR,MTART,MAKTX,SPART,MATKL,MSTAE
+EC-30,FERT,Electric counterbalance EC-30,TM,TRUCK,
+RR-50,FERT,Reach truck RR-50,RY,TRUCK,
+HS-30,HALB,Hydraulic system EC-30,TM,ASSY,
+HY-50,HALB,Hydraulic unit RR-50,RY,ASSY,
+100-2345,ERSA,Hydraulic pump motor,TM,HYD-PMOTOR,DS
+100-2345B,ERSA,"Hydraulic pump motor, rev B",TM,HYD-PMOTOR,
+100-2210,ERSA,Hydraulic pump,TM,HYD-PUMP,
+100-2290,ERSA,Lift valve,TM,HYD-VALVE,
+R-778,ERSA,Hydraulic pump motor,RY,HYD-PMOTOR,
+R-612,ERSA,Hydraulic pump,RY,HYD-PUMP,
+R-640,ERSA,Lift valve,RY,HYD-VALVE,
+WF-400,IBAU,Wire feed unit RW-400,TM,ASSY,
+TC-400,IBAU,Torch and cable package RW-400,TM,ASSY,
+HPU-220,IBAU,Hydraulic power unit PB-220,TM,ASSY,
+MRO-5521,ERSA,Wire feed drive motor 24 V,TM,WLD-FEED,DS
+MRO-5521A,ERSA,"Wire feed drive motor 24 V, rev A",TM,WLD-FEED,
+MRO-5530,ERSA,Feed roll set 1.2 mm,TM,WLD-ROLL,
+MRO-5602,ERSA,Torch liner 4.5 m,TM,WLD-LINER,
+MRO-6610,ERSA,Main hydraulic pump 45 cc,TM,PB-PUMP,
+MRO-6625,ERSA,Pressure relief valve,TM,PB-VALVE,
+MRO-6640,ERSA,Suction strainer,TM,PB-FILTER,
